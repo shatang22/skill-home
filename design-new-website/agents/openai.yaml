@@ -1,0 +1,10 @@
+interface:
+  display_name: 新网站前端设计
+  short_description: 首次建站时从 Directoryyy 挑选真实参考，直接实现并验证网页。
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
